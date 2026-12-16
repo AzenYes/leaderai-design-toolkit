@@ -7,6 +7,8 @@
 > **[LeaderAI 立得 AI](https://www.leaderai.top/)｜一站式 AI 工具聚合平台**
 >
 > 从探索设计风格到预演运镜，图像生成、视频生成和大语言模型（LLM）都能在这里使用。部分模型通过优惠渠道**低至官方原价的 1 折**。[查看模型与优惠 →](https://www.leaderai.top/)
+>
+> [![访问 LeaderAI 立得设计应用网，查看智能生图、精模渲染和漫游视频等工具](assets/leaderai-home.webp)](https://www.leaderai.top/)
 
 ## [Lead-电影级可视化](skills/lead-cinematic-visualization/SKILL.md)
 
