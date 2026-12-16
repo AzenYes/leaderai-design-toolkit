@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lead-电影级可视化"
+  short_description: "基于三维模型制作电影感写实效果图与镜头动画，优先从专业效果图网站选参考"
+  default_prompt: "请用 $lead-cinematic-visualization 确认我的模型和参考。缺少参考时，优先展示专业效果图网站的作品，必要时补充摄影，再按选定方向制作图片或视频。"
