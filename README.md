@@ -1,8 +1,14 @@
 # LeaderAI 设计工具包
 
+## 光的居所 · 建筑混剪
+
+<a href="https://github.com/AzenYes/leaderai-design-toolkit/releases/download/examples-v1/00-house-of-light-montage.mp4"><img src="example/previews/00-house-of-light-montage.webp" alt="《光的居所》建筑混剪，从暮色水庭、城市塔楼和蓬皮杜中心到雪中的林间住宅" width="100%"></a>
+
+**[下载 4K 有声原片](https://github.com/AzenYes/leaderai-design-toolkit/releases/download/examples-v1/00-house-of-light-montage.mp4)** · 18 秒 · MP4 · 168 MB
+
 ## 建筑可视化实例
 
-点击预览图下载原图或完整视频，也可[查看全部 10 个原件](https://github.com/AzenYes/leaderai-design-toolkit/releases/tag/examples-v1)。
+点击预览图下载原图或完整视频，也可[查看混剪和全部 10 个实例](https://github.com/AzenYes/leaderai-design-toolkit/releases/tag/examples-v1)。
 
 <table>
   <tr>
