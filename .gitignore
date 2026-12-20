@@ -2,3 +2,7 @@
 /.code/
 .DS_Store
 Thumbs.db
+
+# Full-resolution examples are distributed via GitHub Releases.
+/example/*.png
+/example/*.mp4
